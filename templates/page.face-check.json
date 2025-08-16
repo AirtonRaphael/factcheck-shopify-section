@@ -1,0 +1,14 @@
+{
+  "sections": {
+    "main": {
+      "type": "faceseek-widget",
+      "settings": {
+        "heading": "Where else has this image appeared?",
+        "widget": "both"
+      }
+    }
+  },
+  "order": [
+    "main"
+  ]
+}
